@@ -1,0 +1,26 @@
+
+
+###
+data = {
+    nombre: 'Leonel', 
+    telefono: '64646464', 
+    email: 'guasimo01@gmail.com', 
+    recibo: 'Sí, lo tengo', 
+    residencia: 'Urbanización abierta (sin administración)',
+    plano: "Sí, tengo el plano",
+    interes: "Algo depende del costo"
+}
+
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz_MzsGCRr-F_qbWbvtfspKOHFAypuWx2e0wcJK95pwfHDB47CYIyawFxN7QrjAb1e3/exec';
+
+    const response = await fetch(
+        APPS_SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+        }
+    );
+
+
+
